@@ -1,0 +1,10 @@
+<annotation>
+	<folder>dataset_genannotations</folder>
+	<filename>2018_11_01_22_20_6925.png</filename>
+	<source>randomgazebomanager_pkg</source>
+	<size>
+		<depth>3</depth>
+	<width>640</width><height>480</height></size>
+	<segmented>0</segmented>
+	
+<object><name>demo_spam1</name><pose3d><x_com>0.470420082691</x_com><y_com>0.0277318612398</y_com><z_com>0.639748773876</z_com><quat_x>8.50742482259e-07</quat_x><quat_y>-4.73449696357e-10</quat_y><quat_z>3.70017113655e-08</quat_z><quat_w>1.0</quat_w></pose3d></object></annotation>
